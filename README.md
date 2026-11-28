@@ -18,7 +18,7 @@
 
 <p align="center">
   <b>📖 <a href="https://picayune-sole-109.notion.site/fund-toolkit-3cfa5738c643809099b5d37e59fb9270">完整演示与常见问题</a></b>
-  —— 从拿到代码到生成报告的逐步演示，以及每个功能的口径说明
+  —— 从拿到代码到生成报告的逐步演示，以及每个功能的口径详细说明
 </p>
 
 ---
