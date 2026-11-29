@@ -11,14 +11,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.8%2B-blue" alt="Python"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green" alt="License"></a>
-  <a href="https://github.com/nox-1354/fund-toolkit"><img src="https://img.shields.io/github/stars/nox-1354/fund-toolkit?style=social" alt="Stars"></a>
-</p>
-
-<p align="center">
-  <b>📖 <a href="https://picayune-sole-109.notion.site/fund-toolkit-3cfa5738c643809099b5d37e59fb9270">完整演示与常见问题</a></b>
-  —— 从拿到代码到生成报告的逐步演示，以及每个功能的口径详细说明
+  <a href="https://nox-1354.github.io/fund-toolkit/"><b>📺 模拟Agent环境演示</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://picayune-sole-109.notion.site/fund-toolkit-3cfa5738c643809099b5d37e59fb9270"><b>📖 详细介绍与问题说明</b></a>
 </p>
 
 ---
